@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
 		<TargetFrameworks>net8.0;net9.0;net10.0;net11.0</TargetFrameworks>
@@ -7,7 +7,7 @@
 		<IsPackable>false</IsPackable>
 		<IsTestProject>true</IsTestProject>
 		<OutputType>Exe</OutputType>
-		<NoWarn>$(NoWarn);IDE0130</NoWarn>
+		<NoWarn>$(NoWarn);IDE0130;CS0435</NoWarn>
 	</PropertyGroup>
 
   <ItemGroup>
