@@ -29,8 +29,62 @@ jobs:
     - name: Build
       run: dotnet build --no-restore --configuration Release
       
-    - name: Test
-      run: dotnet test --no-restore --configuration Release --logger:"console;verbosity=normal" --collect:"XPlat Code Coverage" --settings coverlet.runsettings
+    - name: Test .NET 8.0 Backport.System.Threading.Lock.Tests
+      run: dotnet test Backport.System.Threading.Lock.Tests/Backport.System.Threading.Lock.Tests.csproj --framework net8.0 --no-restore --configuration Release -- --coverage --coverage-output-format cobertura --coverage-output Backport.System.Threading.Lock.Tests.net8.0.cobertura.xml --results-directory ${{ github.workspace }}/coverage
+
+    - name: Test .NET 9.0 Backport.System.Threading.Lock.Tests
+      run: dotnet test Backport.System.Threading.Lock.Tests/Backport.System.Threading.Lock.Tests.csproj --framework net9.0 --no-restore --configuration Release -- --coverage --coverage-output-format cobertura --coverage-output Backport.System.Threading.Lock.Tests.net9.0.cobertura.xml --results-directory ${{ github.workspace }}/coverage
+
+    - name: Test .NET 10.0 Backport.System.Threading.Lock.Tests
+      run: dotnet test Backport.System.Threading.Lock.Tests/Backport.System.Threading.Lock.Tests.csproj --framework net10.0 --no-restore --configuration Release -- --coverage --coverage-output-format cobertura --coverage-output Backport.System.Threading.Lock.Tests.net10.0.cobertura.xml --results-directory ${{ github.workspace }}/coverage
+
+    - name: Test .NET 11.0 Backport.System.Threading.Lock.Tests
+      run: dotnet test Backport.System.Threading.Lock.Tests/Backport.System.Threading.Lock.Tests.csproj --framework net11.0 --no-restore --configuration Release -- --coverage --coverage-output-format cobertura --coverage-output Backport.System.Threading.Lock.Tests.net11.0.cobertura.xml --results-directory ${{ github.workspace }}/coverage
+
+    - name: Test .NET 8.0 Backport.System.Threading.Lock.SourceGenerator.Tests
+      run: dotnet test Backport.System.Threading.Lock.SourceGenerator.Tests/Backport.System.Threading.Lock.SourceGenerator.Tests.csproj --framework net8.0 --no-restore --configuration Release -- --coverage --coverage-output-format cobertura --coverage-output Backport.System.Threading.Lock.SourceGenerator.Tests.net8.0.cobertura.xml --results-directory ${{ github.workspace }}/coverage
+
+    - name: Test .NET 9.0 Backport.System.Threading.Lock.SourceGenerator.Tests
+      run: dotnet test Backport.System.Threading.Lock.SourceGenerator.Tests/Backport.System.Threading.Lock.SourceGenerator.Tests.csproj --framework net9.0 --no-restore --configuration Release -- --coverage --coverage-output-format cobertura --coverage-output Backport.System.Threading.Lock.SourceGenerator.Tests.net9.0.cobertura.xml --results-directory ${{ github.workspace }}/coverage
+
+    - name: Test .NET 10.0 Backport.System.Threading.Lock.SourceGenerator.Tests
+      run: dotnet test Backport.System.Threading.Lock.SourceGenerator.Tests/Backport.System.Threading.Lock.SourceGenerator.Tests.csproj --framework net10.0 --no-restore --configuration Release -- --coverage --coverage-output-format cobertura --coverage-output Backport.System.Threading.Lock.SourceGenerator.Tests.net10.0.cobertura.xml --results-directory ${{ github.workspace }}/coverage
+
+    - name: Test .NET 11.0 Backport.System.Threading.Lock.SourceGenerator.Tests
+      run: dotnet test Backport.System.Threading.Lock.SourceGenerator.Tests/Backport.System.Threading.Lock.SourceGenerator.Tests.csproj --framework net11.0 --no-restore --configuration Release -- --coverage --coverage-output-format cobertura --coverage-output Backport.System.Threading.Lock.SourceGenerator.Tests.net11.0.cobertura.xml --results-directory ${{ github.workspace }}/coverage
+
+    - name: Test .NET 8.0 Backport.System.Threading.Lock.ThreadAbortableTests
+      run: dotnet test Backport.System.Threading.Lock.ThreadAbortableTests/Backport.System.Threading.Lock.ThreadAbortableTests.csproj --framework net8.0 --no-restore --configuration Release -- --coverage --coverage-output-format cobertura --coverage-output Backport.System.Threading.Lock.ThreadAbortableTests.net8.0.cobertura.xml --results-directory ${{ github.workspace }}/coverage
+
+    - name: Test .NET 9.0 Backport.System.Threading.Lock.ThreadAbortableTests
+      run: dotnet test Backport.System.Threading.Lock.ThreadAbortableTests/Backport.System.Threading.Lock.ThreadAbortableTests.csproj --framework net9.0 --no-restore --configuration Release -- --coverage --coverage-output-format cobertura --coverage-output Backport.System.Threading.Lock.ThreadAbortableTests.net9.0.cobertura.xml --results-directory ${{ github.workspace }}/coverage
+
+    - name: Test .NET 10.0 Backport.System.Threading.Lock.ThreadAbortableTests
+      run: dotnet test Backport.System.Threading.Lock.ThreadAbortableTests/Backport.System.Threading.Lock.ThreadAbortableTests.csproj --framework net10.0 --no-restore --configuration Release -- --coverage --coverage-output-format cobertura --coverage-output Backport.System.Threading.Lock.ThreadAbortableTests.net10.0.cobertura.xml --results-directory ${{ github.workspace }}/coverage
+
+    - name: Test .NET 11.0 Backport.System.Threading.Lock.ThreadAbortableTests
+      run: dotnet test Backport.System.Threading.Lock.ThreadAbortableTests/Backport.System.Threading.Lock.ThreadAbortableTests.csproj --framework net11.0 --no-restore --configuration Release -- --coverage --coverage-output-format cobertura --coverage-output Backport.System.Threading.Lock.ThreadAbortableTests.net11.0.cobertura.xml --results-directory ${{ github.workspace }}/coverage
+
+    - name: Test .NET 8.0 Backport.System.Threading.Lock.SourceGenerator.ThreadAbortableTests
+      run: dotnet test Backport.System.Threading.Lock.SourceGenerator.ThreadAbortableTests/Backport.System.Threading.Lock.SourceGenerator.ThreadAbortableTests.csproj --framework net8.0 --no-restore --configuration Release -- --coverage --coverage-output-format cobertura --coverage-output Backport.System.Threading.Lock.SourceGenerator.ThreadAbortableTests.net8.0.cobertura.xml --results-directory ${{ github.workspace }}/coverage
+
+    - name: Test .NET 9.0 Backport.System.Threading.Lock.SourceGenerator.ThreadAbortableTests
+      run: dotnet test Backport.System.Threading.Lock.SourceGenerator.ThreadAbortableTests/Backport.System.Threading.Lock.SourceGenerator.ThreadAbortableTests.csproj --framework net9.0 --no-restore --configuration Release -- --coverage --coverage-output-format cobertura --coverage-output Backport.System.Threading.Lock.SourceGenerator.ThreadAbortableTests.net9.0.cobertura.xml --results-directory ${{ github.workspace }}/coverage
+
+    - name: Test .NET 10.0 Backport.System.Threading.Lock.SourceGenerator.ThreadAbortableTests
+      run: dotnet test Backport.System.Threading.Lock.SourceGenerator.ThreadAbortableTests/Backport.System.Threading.Lock.SourceGenerator.ThreadAbortableTests.csproj --framework net10.0 --no-restore --configuration Release -- --coverage --coverage-output-format cobertura --coverage-output Backport.System.Threading.Lock.SourceGenerator.ThreadAbortableTests.net10.0.cobertura.xml --results-directory ${{ github.workspace }}/coverage
+
+    - name: Test .NET 11.0 Backport.System.Threading.Lock.SourceGenerator.ThreadAbortableTests
+      run: dotnet test Backport.System.Threading.Lock.SourceGenerator.ThreadAbortableTests/Backport.System.Threading.Lock.SourceGenerator.ThreadAbortableTests.csproj --framework net11.0 --no-restore --configuration Release -- --coverage --coverage-output-format cobertura --coverage-output Backport.System.Threading.Lock.SourceGenerator.ThreadAbortableTests.net11.0.cobertura.xml --results-directory ${{ github.workspace }}/coverage
+
+    - name: Code Coverage
+      uses: codecov/codecov-action@v5
+      with:
+        token: ${{ secrets.CODECOV_TOKEN }}
+        directory: ${{ github.workspace }}/coverage
+        files: ${{ github.workspace }}/coverage/Backport.System.Threading.Lock.Tests.net8.0.cobertura.xml,${{ github.workspace }}/coverage/Backport.System.Threading.Lock.Tests.net9.0.cobertura.xml,${{ github.workspace }}/coverage/Backport.System.Threading.Lock.Tests.net10.0.cobertura.xml,${{ github.workspace }}/coverage/Backport.System.Threading.Lock.Tests.net11.0.cobertura.xml,        ${{ github.workspace }}/coverage/Backport.System.Threading.Lock.SourceGenerator.Tests.net8.0.cobertura.xml,${{ github.workspace }}/coverage/Backport.System.Threading.Lock.SourceGenerator.Tests.net9.0.cobertura.xml,${{ github.workspace }}/coverage/Backport.System.Threading.Lock.SourceGenerator.Tests.net10.0.cobertura.xml,${{ github.workspace }}/coverage/Backport.System.Threading.Lock.SourceGenerator.Tests.net11.0.cobertura.xml,        ${{ github.workspace }}/coverage/Backport.System.Threading.Lock.ThreadAbortableTests.net8.0.cobertura.xml,${{ github.workspace }}/coverage/Backport.System.Threading.Lock.ThreadAbortableTests.net9.0.cobertura.xml,${{ github.workspace }}/coverage/Backport.System.Threading.Lock.ThreadAbortableTests.net10.0.cobertura.xml,${{ github.workspace }}/coverage/Backport.System.Threading.Lock.ThreadAbortableTests.net11.0.cobertura.xml,        ${{ github.workspace }}/coverage/Backport.System.Threading.Lock.SourceGenerator.ThreadAbortableTests.net8.0.cobertura.xml,${{ github.workspace }}/coverage/Backport.System.Threading.Lock.SourceGenerator.ThreadAbortableTests.net9.0.cobertura.xml,${{ github.workspace }}/coverage/Backport.System.Threading.Lock.SourceGenerator.ThreadAbortableTests.net10.0.cobertura.xml,${{ github.workspace }}/coverage/Backport.System.Threading.Lock.SourceGenerator.ThreadAbortableTests.net11.0.cobertura.xml
+        disable_search: true
+        fail_ci_if_error: true
 
     - name: Code Coverage
       uses: codecov/codecov-action@v5
