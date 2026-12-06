@@ -14,6 +14,7 @@
 		<DefineConstants>AOT_COMPATIBLE</DefineConstants>
 	</PropertyGroup>
 	<ItemGroup>
+    <PackageReference Include="StyleCop.Analyzers" PrivateAssets="All" />
 		<AdditionalFiles Include="$(MSBuildThisFileDirectory)stylecop.json" Link="stylecop.json" />
 	</ItemGroup>
 </Project>

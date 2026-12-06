@@ -11,7 +11,8 @@
       "xmlHeader": false
     },
     "layoutRules": {
-      "newlineAtEndOfFile": "require"
+      "newlineAtEndOfFile": "require",
+      "allowDoWhileOnClosingBrace": true
     },
     "orderingRules": {
       "systemUsingDirectivesFirst": true,

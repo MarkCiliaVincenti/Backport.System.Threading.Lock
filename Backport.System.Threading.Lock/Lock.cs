@@ -1,4 +1,4 @@
-﻿// Copyright (c) All contributors. All rights reserved.
+// Copyright (c) All contributors. All rights reserved.
 // Licensed under the MIT license. See LICENSE file in the project root for full license information.
 
 #pragma warning disable SA1625 // ElementDocumentationMustNotBeCopiedAndPasted
@@ -108,6 +108,7 @@ sealed class Lock
     /// <summary>
     /// A disposable structure that is returned by <see cref="EnterScope()"/>, which when disposed, exits the lock.
     /// </summary>
+    /// <param name="lock">The lock to exit when the scope is disposed.</param>
     public ref struct Scope(Lock @lock)
     {
         /// <summary>
